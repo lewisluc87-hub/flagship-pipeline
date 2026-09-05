@@ -1,5 +1,7 @@
 # Flagship pipeline
 
+[![CI](https://github.com/lewisluc87-hub/flagship-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/lewisluc87-hub/flagship-pipeline/actions/workflows/ci.yml)
+
 Takes one YouTube URL and produces a transcript, an AI scene breakdown, and
 a reactive waveform video, all in one consolidated output folder -- by
 orchestrating three separately-built tools:
